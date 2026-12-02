@@ -34,7 +34,7 @@ Sekar
 
 [![GitHub](https://img.shields.io/badge/GITHUB-sekarmeisa003-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sekarmeisa003)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-sekarmeisap-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sekarmeisap)
-[![TikTok](https://img.shields.io/badge/TIKTOK-tsukasa_02-black?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@tsukasa_02)
+[![TikTok](https://img.shields.io/badge/TIKTOK-tsu_kasa02-black?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@tsu_kasa02)
 
 
 ## License & Copyright
